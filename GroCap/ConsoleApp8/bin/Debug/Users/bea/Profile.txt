@@ -1,0 +1,7 @@
+Username|bea
+Password|bea
+Gmail|bea@gmail.com
+Budget|5000
+Savings|1000
+Visits|Every Week
+Members|8 - 10 Family Members

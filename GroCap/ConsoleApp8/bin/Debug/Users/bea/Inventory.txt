@@ -1,0 +1,7 @@
+Rice|50|15|Essential
+Eggs|8|60|Essential
+Bread|40|6|Essential
+Water|25|15|Essential
+Chicken|220|3|Essential
+Milk|95|2|Essential
+Vegetables|100|5|Essential

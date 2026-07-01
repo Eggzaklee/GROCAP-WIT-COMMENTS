@@ -1,0 +1,7 @@
+Username|marcogian
+Password|marcogian
+Gmail|gianxmarco@gmail.com
+Budget|10000
+Savings|500
+Visits|Every 2 Weeks
+Members|4-7
